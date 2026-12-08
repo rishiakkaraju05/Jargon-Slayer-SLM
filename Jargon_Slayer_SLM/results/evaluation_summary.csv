@@ -1,0 +1,3 @@
+Model,Correct,Total,Accuracy
+Base Qwen2.5-1.5B-Instruct,10,20,50.0%
+Fine-tuned Qwen2.5-1.5B-Instruct + LoRA,20,20,100.0%

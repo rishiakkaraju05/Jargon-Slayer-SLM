@@ -1,0 +1,20 @@
+{"input": "linen stock mein availble hai kya?", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "polyester stock mein available hai kya?", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "order dispatch hua kya?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "rayon ka rate kya hai? pls", "output": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "bhai 250m silk green chaiye", "output": {"item": "silk", "quantity": 250, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "order dispatch hua kya?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "mera order cancel kar do", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "bhai 750m wool green chahiye pls", "output": {"item": "wool", "quantity": 750, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "bhai 250m rayon green chaiye", "output": {"item": "rayon", "quantity": 250, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "linen ka rate kya hai?", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "mera order cancel kar do", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "silk ka rate kya hai?", "output": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "linen stock mein available hai kya?", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "order dispatch hua kya?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "linen stock mein available hai kya?", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "polyester stock mein available hai kya? pls", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "polyester stock mein available hai kya?", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "poly cotton stock mein available hai kya?", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "bhai 250m silk black chaiye", "output": {"item": "silk", "quantity": 250, "unit": "meter", "color": "black", "intent": "place_order", "delivery_date": null}}
+{"input": "denim stock mein available hai kya?", "output": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}

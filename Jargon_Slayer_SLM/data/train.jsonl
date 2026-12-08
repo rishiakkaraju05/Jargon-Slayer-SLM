@@ -1,0 +1,180 @@
+{"input": "please cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "bhai order cancel karna hai", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "I want to cancel my previous order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "please cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "order nahi chaiye ab cancel karo", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "plz cancel my order pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "order kaha tak pahucha?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "delivery kab hogi?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "mera parcel abhi tak nahi aaya", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "mera order kab tak deliver hoga?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "bhai delivery status batao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "please arrange 200m poly cotton in yellow", "output": {"item": "poly cotton", "quantity": 200, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "navy blue denim ke 1000 meter chahiye pls", "output": {"item": "denim", "quantity": 1000, "unit": "meter", "color": "navy blue", "intent": "place_order", "delivery_date": null}}
+{"input": "mujhe 50 meter yellow polyester chahiye pls", "output": {"item": "polyester", "quantity": 50, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "mujhe 100 meter white silk chaiye", "output": {"item": "silk", "quantity": 100, "unit": "meter", "color": "white", "intent": "place_order", "delivery_date": null}}
+{"input": "need 1000 meters of blue cotton", "output": {"item": "cotton", "quantity": 1000, "unit": "meter", "color": "blue", "intent": "place_order", "delivery_date": null}}
+{"input": "yellow denim ke 500 meter chahiye", "output": {"item": "denim", "quantity": 500, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "what is the prce of polyester? pls", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "rate send karo denim ka", "output": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "how much for 200m poly cotton? pls", "output": {"item": "poly cotton", "quantity": 200, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "navy blue linen kitne ka milega?", "output": {"item": "linen", "quantity": null, "unit": null, "color": "navy blue", "intent": "price_check", "delivery_date": null}}
+{"input": "iska per meter rate kya hai wool ka? pls", "output": {"item": "wool", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "navy blue wool kitne ka milega?", "output": {"item": "wool", "quantity": null, "unit": null, "color": "navy blue", "intent": "price_check", "delivery_date": null}}
+{"input": "cotton milega kya?", "output": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "750m cotton availble hai?", "output": {"item": "cotton", "quantity": 750, "unit": "meter", "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "silk milega kya?", "output": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "bhai polyester ka stock check karo", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "do you have wool available? pls", "output": {"item": "wool", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "bhai cotton ka stock check karo pls", "output": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "50m linen available hai? pls", "output": {"item": "linen", "quantity": 50, "unit": "meter", "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "mera parcel abhi tak nahi aaya", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "bhai delivery status batao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "need 750 meters of green silk", "output": {"item": "silk", "quantity": 750, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "plz cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "bhai order cancel karna hai pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "order kaha tak pahucha?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "delivery kab hogi?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "cancel krna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "how much for 250m silk?", "output": {"item": "silk", "quantity": 250, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "500m rayon availble hai?", "output": {"item": "rayon", "quantity": 500, "unit": "meter", "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "red poly cotton hai kya? pls", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": "red", "intent": "stock_check", "delivery_date": null}}
+{"input": "order hata do plz", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "mujhe 50 meter blue silk chahiye", "output": {"item": "silk", "quantity": 50, "unit": "meter", "color": "blue", "intent": "place_order", "delivery_date": null}}
+{"input": "bhai wool ka stock check karo pls", "output": {"item": "wool", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "need 1000 meters of green linen", "output": {"item": "linen", "quantity": 1000, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "bhai silk ka price batao", "output": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "50m cotton availble hai?", "output": {"item": "cotton", "quantity": 50, "unit": "meter", "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "black rayon kitne ka milega? pls", "output": {"item": "rayon", "quantity": null, "unit": null, "color": "black", "intent": "price_check", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "plz cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "500m denim availble hai?", "output": {"item": "denim", "quantity": 500, "unit": "meter", "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "bhai linen ka price batao", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "750 meter blue rayon order krna hai", "output": {"item": "rayon", "quantity": 750, "unit": "meter", "color": "blue", "intent": "place_order", "delivery_date": null}}
+{"input": "bhai order cancel krna hai", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "I want to cancel my previous order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "1000 meter red linen order karna hai", "output": {"item": "linen", "quantity": 1000, "unit": "meter", "color": "red", "intent": "place_order", "delivery_date": null}}
+{"input": "denim milega kya?", "output": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "rate send karo poly cotton ka", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "mujhe 50 meter white linen chaiye", "output": {"item": "linen", "quantity": 50, "unit": "meter", "color": "white", "intent": "place_order", "delivery_date": null}}
+{"input": "100 meter green cotton order krna hai", "output": {"item": "cotton", "quantity": 100, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "when will my order arrive? pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "is blue rayon currently in stock?", "output": {"item": "rayon", "quantity": null, "unit": null, "color": "blue", "intent": "stock_check", "delivery_date": null}}
+{"input": "iska per meter rate kya hai rayon ka?", "output": {"item": "rayon", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "please cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "I want to cancel my previous order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "plz arrange 100m poly cotton in blue", "output": {"item": "poly cotton", "quantity": 100, "unit": "meter", "color": "blue", "intent": "place_order", "delivery_date": null}}
+{"input": "cancel krna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "order hata do please", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "how much for 50m poly cotton?", "output": {"item": "poly cotton", "quantity": 50, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "iska per meter rate kya hai silk ka?", "output": {"item": "silk", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "please arrange 50m cotton in yellow", "output": {"item": "cotton", "quantity": 50, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "plz cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "bhai delivery status batao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "rate send karo silk ka", "output": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "sir 200m denim bhej do", "output": {"item": "denim", "quantity": 200, "unit": "meter", "color": null, "intent": "place_order", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "need 250 meters of blue linen", "output": {"item": "linen", "quantity": 250, "unit": "meter", "color": "blue", "intent": "place_order", "delivery_date": null}}
+{"input": "rate send karo wool ka", "output": {"item": "wool", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "bhai delivery status batao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "blue wool kitne ka milega?", "output": {"item": "wool", "quantity": null, "unit": null, "color": "blue", "intent": "price_check", "delivery_date": null}}
+{"input": "please arrange 100m denim in red pls", "output": {"item": "denim", "quantity": 100, "unit": "meter", "color": "red", "intent": "place_order", "delivery_date": null}}
+{"input": "need 100 meters of blue poly cotton", "output": {"item": "poly cotton", "quantity": 100, "unit": "meter", "color": "blue", "intent": "place_order", "delivery_date": null}}
+{"input": "when will my order arrive? pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "order hata do plz", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "bhai delivery status btao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "bhai order cancel krna hai pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "order hata do plz", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "sir 500m denim bhej do", "output": {"item": "denim", "quantity": 500, "unit": "meter", "color": null, "intent": "place_order", "delivery_date": null}}
+{"input": "is green denim currently in stock?", "output": {"item": "denim", "quantity": null, "unit": null, "color": "green", "intent": "stock_check", "delivery_date": null}}
+{"input": "iska per meter rate kya hai poly cotton ka?", "output": {"item": "poly cotton", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "bhai order cancel krna hai", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "do you have poly cotton availble?", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "plz arrange 500m poly cotton in yellow", "output": {"item": "poly cotton", "quantity": 500, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "delivery kab hogi?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "is red polyester currently in stock?", "output": {"item": "polyester", "quantity": null, "unit": null, "color": "red", "intent": "stock_check", "delivery_date": null}}
+{"input": "red wool kitne ka milega? pls", "output": {"item": "wool", "quantity": null, "unit": null, "color": "red", "intent": "price_check", "delivery_date": null}}
+{"input": "750 meter red silk order karna hai", "output": {"item": "silk", "quantity": 750, "unit": "meter", "color": "red", "intent": "place_order", "delivery_date": null}}
+{"input": "need 100 meters of yellow poly cotton", "output": {"item": "poly cotton", "quantity": 100, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "100 meter red wool order karna hai pls", "output": {"item": "wool", "quantity": 100, "unit": "meter", "color": "red", "intent": "place_order", "delivery_date": null}}
+{"input": "do you have denim availble?", "output": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "please arrange 100m rayon in green", "output": {"item": "rayon", "quantity": 100, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "bhai silk ka prce btao pls", "output": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "linen milega kya?", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "iska per meter rate kya hai silk ka?", "output": {"item": "silk", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "is blue denim currently in stock? pls", "output": {"item": "denim", "quantity": null, "unit": null, "color": "blue", "intent": "stock_check", "delivery_date": null}}
+{"input": "order kaha tak pahucha? pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "how much for 50m silk?", "output": {"item": "silk", "quantity": 50, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "order hata do plz", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "mera parcel abhi tak nahi aaya", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "what is the price of denim?", "output": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "how much for 500m cotton?", "output": {"item": "cotton", "quantity": 500, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "order kaha tak pahucha?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "black rayon ke 250 meter chaiye", "output": {"item": "rayon", "quantity": 250, "unit": "meter", "color": "black", "intent": "place_order", "delivery_date": null}}
+{"input": "how much for 250m polyester?", "output": {"item": "polyester", "quantity": 250, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "sir 250m wool bhej do", "output": {"item": "wool", "quantity": 250, "unit": "meter", "color": null, "intent": "place_order", "delivery_date": null}}
+{"input": "mujhe 50 meter yellow silk chahiye", "output": {"item": "silk", "quantity": 50, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "mujhe 200 meter navy blue denim chahiye", "output": {"item": "denim", "quantity": 200, "unit": "meter", "color": "navy blue", "intent": "place_order", "delivery_date": null}}
+{"input": "delivery kab hogi? pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "cancel krna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "rate send karo poly cotton ka", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "delivery kab hogi?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "do you have polyester availble?", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "please cancel my order pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "cancel krna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "I want to cancel my previous order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "bhai delivery status batao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "mera parcel abhi tak nahi aaya pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "rate send karo rayon ka", "output": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "i want to cancel my previous order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "order hata do please", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "plz arrange 50m silk in green", "output": {"item": "silk", "quantity": 50, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "bhai wool ka price batao", "output": {"item": "wool", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "mera parcel abhi tak nahi aaya", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "cancel karna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "blue linen hai kya?", "output": {"item": "linen", "quantity": null, "unit": null, "color": "blue", "intent": "stock_check", "delivery_date": null}}
+{"input": "what is the prce of linen? pls", "output": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "bhai delivery status btao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "what is the price of cotton?", "output": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "do you have cotton available?", "output": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "is white poly cotton currently in stock?", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": "white", "intent": "stock_check", "delivery_date": null}}
+{"input": "do you have wool availble?", "output": {"item": "wool", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "white polyester hai kya?", "output": {"item": "polyester", "quantity": null, "unit": null, "color": "white", "intent": "stock_check", "delivery_date": null}}
+{"input": "white denim kitne ka milega?", "output": {"item": "denim", "quantity": null, "unit": null, "color": "white", "intent": "price_check", "delivery_date": null}}
+{"input": "sir 250m denim bhej do", "output": {"item": "denim", "quantity": 250, "unit": "meter", "color": null, "intent": "place_order", "delivery_date": null}}
+{"input": "order nahi chahiye ab cancel karo", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "is yellow cotton currently in stock? pls", "output": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "stock_check", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "bhai delivery status btao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "iska per meter rate kya hai poly cotton ka?", "output": {"item": "poly cotton", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "mera parcel abhi tak nahi aaya", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "iska per meter rate kya hai cotton ka?", "output": {"item": "cotton", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "please arrange 200m silk in black", "output": {"item": "silk", "quantity": 200, "unit": "meter", "color": "black", "intent": "place_order", "delivery_date": null}}
+{"input": "poly cotton milega kya?", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "wool milega kya?", "output": {"item": "wool", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "order hata do plz pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "sir 50m cotton bhej do", "output": {"item": "cotton", "quantity": 50, "unit": "meter", "color": null, "intent": "place_order", "delivery_date": null}}
+{"input": "cancel krna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "mera order kab tak deliver hoga? pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "is red silk currently in stock?", "output": {"item": "silk", "quantity": null, "unit": null, "color": "red", "intent": "stock_check", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "is white silk currently in stock?", "output": {"item": "silk", "quantity": null, "unit": null, "color": "white", "intent": "stock_check", "delivery_date": null}}
+{"input": "bhai delivery status batao", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "when will my order arrive?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "i want to cancel my previous order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "iska per meter rate kya hai cotton ka? pls", "output": {"item": "cotton", "quantity": null, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "bhai order cancel krna hai pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "need 50 meters of green poly cotton", "output": {"item": "poly cotton", "quantity": 50, "unit": "meter", "color": "green", "intent": "place_order", "delivery_date": null}}
+{"input": "yellow polyester kitne ka milega?", "output": {"item": "polyester", "quantity": null, "unit": null, "color": "yellow", "intent": "price_check", "delivery_date": null}}
+{"input": "cancel krna hai order ko", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "mera order kab tak deliver hoga?", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "need 200 meters of yellow poly cotton pls", "output": {"item": "poly cotton", "quantity": 200, "unit": "meter", "color": "yellow", "intent": "place_order", "delivery_date": null}}
+{"input": "rate send karo polyester ka", "output": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "price_check", "delivery_date": null}}
+{"input": "plz cancel my order", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "do you have poly cotton available?", "output": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check", "delivery_date": null}}
+{"input": "order hata do please", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "cancel_order", "delivery_date": null}}
+{"input": "sir 500m denim bhej do", "output": {"item": "denim", "quantity": 500, "unit": "meter", "color": null, "intent": "place_order", "delivery_date": null}}
+{"input": "mera order kab tak deliver hoga? pls", "output": {"item": null, "quantity": null, "unit": null, "color": null, "intent": "delivery_status", "delivery_date": null}}
+{"input": "how much for 750m denim?", "output": {"item": "denim", "quantity": 750, "unit": "meter", "color": null, "intent": "price_check", "delivery_date": null}}

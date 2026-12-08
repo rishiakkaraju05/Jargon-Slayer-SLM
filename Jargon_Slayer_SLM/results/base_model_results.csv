@@ -1,0 +1,201 @@
+message,expected,raw_output,prediction,correct
+linen stock mein availble hai kya?,"{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""linen"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
+polyester stock mein available hai kya?,"{'item': 'polyester', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""polyester"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'polyester', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
+order dispatch hua kya?,"{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'delivery_status', 'delivery_date': None}","```json
+{
+  ""item"": null,
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""delivery_status"",
+  ""delivery_date"": ""tomorrow""
+}
+```","{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'delivery_status', 'delivery_date': 'tomorrow'}",False
+rayon ka rate kya hai? pls,"{'item': 'rayon', 'quantity': None, 'unit': None, 'color': None, 'intent': 'price_check', 'delivery_date': None}","```json
+{
+  ""item"": ""rayon"",
+  ""quantity"": null,
+  ""unit"": ""kg"",
+  ""color"": null,
+  ""intent"": ""price_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'rayon', 'quantity': None, 'unit': 'kg', 'color': None, 'intent': 'price_check', 'delivery_date': None}",False
+bhai 250m silk green chaiye,"{'item': 'silk', 'quantity': 250, 'unit': 'meter', 'color': 'green', 'intent': 'place_order', 'delivery_date': None}","```json
+{
+  ""item"": ""silk"",
+  ""quantity"": 250,
+  ""unit"": ""meter"",
+  ""color"": ""green"",
+  ""intent"": ""place_order"",
+  ""delivery_date"": ""tomorrow""
+}
+```","{'item': 'silk', 'quantity': 250, 'unit': 'meter', 'color': 'green', 'intent': 'place_order', 'delivery_date': 'tomorrow'}",False
+order dispatch hua kya?,"{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'delivery_status', 'delivery_date': None}","```json
+{
+  ""item"": null,
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""delivery_status"",
+  ""delivery_date"": ""tomorrow""
+}
+```","{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'delivery_status', 'delivery_date': 'tomorrow'}",False
+mera order cancel kar do,"{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'cancel_order', 'delivery_date': None}","```json
+{
+  ""item"": null,
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""cancel_order"",
+  ""delivery_date"": null
+}
+```","{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'cancel_order', 'delivery_date': None}",True
+bhai 750m wool green chahiye pls,"{'item': 'wool', 'quantity': 750, 'unit': 'meter', 'color': 'green', 'intent': 'place_order', 'delivery_date': None}","```json
+{
+  ""item"": ""wool"",
+  ""quantity"": 750,
+  ""unit"": ""meter"",
+  ""color"": ""green"",
+  ""intent"": ""place_order"",
+  ""delivery_date"": null
+}
+```","{'item': 'wool', 'quantity': 750, 'unit': 'meter', 'color': 'green', 'intent': 'place_order', 'delivery_date': None}",True
+bhai 250m rayon green chaiye,"{'item': 'rayon', 'quantity': 250, 'unit': 'meter', 'color': 'green', 'intent': 'place_order', 'delivery_date': None}","```json
+{
+  ""item"": ""rayon"",
+  ""quantity"": 250,
+  ""unit"": ""meter"",
+  ""color"": ""green"",
+  ""intent"": ""place_order"",
+  ""delivery_date"": ""tomorrow""
+}
+```","{'item': 'rayon', 'quantity': 250, 'unit': 'meter', 'color': 'green', 'intent': 'place_order', 'delivery_date': 'tomorrow'}",False
+linen ka rate kya hai?,"{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'price_check', 'delivery_date': None}","```json
+{
+  ""item"": ""linen"",
+  ""intent"": ""price_check"",
+  ""delivery_date"": null,
+  ""color"": null,
+  ""quantity"": null,
+  ""unit"": ""kg""
+}
+```","{'item': 'linen', 'intent': 'price_check', 'delivery_date': None, 'color': None, 'quantity': None, 'unit': 'kg'}",False
+mera order cancel kar do,"{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'cancel_order', 'delivery_date': None}","```json
+{
+  ""item"": null,
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""cancel_order"",
+  ""delivery_date"": null
+}
+```","{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'cancel_order', 'delivery_date': None}",True
+silk ka rate kya hai?,"{'item': 'silk', 'quantity': None, 'unit': None, 'color': None, 'intent': 'price_check', 'delivery_date': None}","```json
+{
+  ""item"": ""silk"",
+  ""intent"": ""price_check"",
+  ""color"": null,
+  ""unit"": ""kg"",
+  ""delivery_date"": null,
+  ""quantity"": null
+}
+```","{'item': 'silk', 'intent': 'price_check', 'color': None, 'unit': 'kg', 'delivery_date': None, 'quantity': None}",False
+linen stock mein available hai kya?,"{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""linen"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
+order dispatch hua kya?,"{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'delivery_status', 'delivery_date': None}","```json
+{
+  ""item"": null,
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""delivery_status"",
+  ""delivery_date"": ""tomorrow""
+}
+```","{'item': None, 'quantity': None, 'unit': None, 'color': None, 'intent': 'delivery_status', 'delivery_date': 'tomorrow'}",False
+linen stock mein available hai kya?,"{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""linen"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'linen', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
+polyester stock mein available hai kya? pls,"{'item': 'polyester', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""fabric"",
+  ""quantity"": null,
+  ""unit"": ""roll"",
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'fabric', 'quantity': None, 'unit': 'roll', 'color': None, 'intent': 'stock_check', 'delivery_date': None}",False
+polyester stock mein available hai kya?,"{'item': 'polyester', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""polyester"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'polyester', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
+poly cotton stock mein available hai kya?,"{'item': 'poly cotton', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""poly cotton"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'poly cotton', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
+bhai 250m silk black chaiye,"{'item': 'silk', 'quantity': 250, 'unit': 'meter', 'color': 'black', 'intent': 'place_order', 'delivery_date': None}","```json
+{
+  ""item"": ""silk"",
+  ""quantity"": 250,
+  ""unit"": ""meter"",
+  ""color"": ""black"",
+  ""intent"": ""place_order"",
+  ""delivery_date"": ""tomorrow""
+}
+```","{'item': 'silk', 'quantity': 250, 'unit': 'meter', 'color': 'black', 'intent': 'place_order', 'delivery_date': 'tomorrow'}",False
+denim stock mein available hai kya?,"{'item': 'denim', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}","```json
+{
+  ""item"": ""denim"",
+  ""quantity"": null,
+  ""unit"": null,
+  ""color"": null,
+  ""intent"": ""stock_check"",
+  ""delivery_date"": null
+}
+```","{'item': 'denim', 'quantity': None, 'unit': None, 'color': None, 'intent': 'stock_check', 'delivery_date': None}",True
