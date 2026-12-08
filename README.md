@@ -2,6 +2,9 @@
 
 ### Fine-tuning a Small Language Model for Hinglish Textile Order Extraction
 
+## Project Demonstration
+[watch the Jargon Slayer SLM Demo](https://drive.google.com/file/d/1AY-9bdp9fg3V8pKGPGhA3VyxAXoPGdOI/view?usp=sharing)
+
 ## 1. Project Overview
 
 Small textile distributors often receive customer orders and enquiries through WhatsApp. These messages can contain Hinglish, informal language, abbreviations and spelling mistakes.
